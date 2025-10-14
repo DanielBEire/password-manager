@@ -106,7 +106,7 @@ public class App {
                 System.err.println("Could not decrypt password. Is your master password correct?");
             }
         } else {
-            System.out.println("❌ No entry found for '" + websiteToFind + "'.");
+            System.out.println(" No entry found for '" + websiteToFind + "'.");
         }
     }
 
