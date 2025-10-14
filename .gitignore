@@ -1,0 +1,14 @@
+# Compiled Java class files
+target/
+*.class
+
+# Log files
+*.log
+
+# Data files
+vault.dat
+
+# IDE config files
+.idea/
+.vscode/
+*.iml
